@@ -17,7 +17,7 @@
 4. Confirm Scala CLI is installed by running `scala version`.
 5. Run this exact command from the project root:
 
-   `scala run src/main/scala/StudentAcademicPerformanceAnalysis.scala --server=false`
+   scala-cli run src/main/scala/StudentAcademicPerformanceAnalysis.scala --server=false --java-opt=--add-opens=java.base/java.nio=ALL-UNNAMED --java-opt=--add-opens=java.base/java.lang.invoke=ALL-UNNAMED --java-opt=--add-opens=java.base/java.util=ALL-UNNAMED
 
 The Scala source includes directives that select Scala 2.13.16 and Spark Core 4.0.1. The first run may take several minutes while dependencies are downloaded. Later runs should be faster.
 
